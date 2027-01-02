@@ -17,9 +17,10 @@ when this page and that repo disagree, the repo is current.
 * Go at the version in the generated `go.mod` (1.26 or later)
 * `pvtr` 0.23 or later
 * A Gemara Layer 2 control catalog, YAML or JSON, as a file or URL
-* `git` and network access to GitHub: `pvtr generate-plugin` fetches the plugin templates from
+* Network access: `pvtr generate-plugin` downloads the plugin templates from
   [plugin-generator-templates](https://github.com/privateerproj/plugin-generator-templates)
-  (pass `--local-templates` to use a local copy instead)
+  (pass `--local-templates` to use a local copy instead), and runs `go get` and
+  `go mod tidy` in the new plugin either way
 
 ## Step 1: Generate the scaffold
 
